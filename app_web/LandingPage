@@ -1,0 +1,3 @@
+HeroSection(key: SectionKeys.homeKey),
+AboutSection(key: SectionKeys.aboutKey),
+ContactSection(key: SectionKeys.contactKey),
